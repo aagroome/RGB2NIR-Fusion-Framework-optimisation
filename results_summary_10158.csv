@@ -1,0 +1,10 @@
+Dataset,Resolution,PSNR,SSIM
+Canola,128x128,30.19,0.9127
+Canola,64x64,30.09,0.9108
+Canola,16x16,30.10,0.9098
+Drybean,128x128,30.17,0.9111
+Drybean,64x64,30.21,0.9142
+Drybean,16x16,30.28,0.9147
+Wheat,128x128,29.77,0.9091
+Wheat,64x64,30.19,0.9124
+Wheat,16x16,30.09,0.9107

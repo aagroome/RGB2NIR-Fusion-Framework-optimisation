@@ -1,0 +1,33 @@
+2026-11-25 14:38:12,094 Dataset: Wheat; NIR scale: 4x; LR: 0.0002; Epochs: 15; Device: cuda
+2026-11-25 14:38:12,277 Train loader: 75; Test loader: 60
+2026-11-25 14:38:13,472 Training started.
+2026-11-25 14:38:23,174 Epoch 1/15, Loss: 47.8884, PSNR: 21.4003, SSIM: 0.5459
+2026-11-25 14:38:23,197 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 21.4003
+2026-11-25 14:38:29,971 Epoch 2/15, Loss: 24.9794, PSNR: 24.0499, SSIM: 0.6742
+2026-11-25 14:38:29,997 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 24.0499
+2026-11-25 14:38:36,840 Epoch 3/15, Loss: 20.3150, PSNR: 25.4198, SSIM: 0.7290
+2026-11-25 14:38:36,864 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 25.4198
+2026-11-25 14:38:43,679 Epoch 4/15, Loss: 17.9160, PSNR: 26.2402, SSIM: 0.7639
+2026-11-25 14:38:43,702 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 26.2402
+2026-11-25 14:38:50,512 Epoch 5/15, Loss: 16.4562, PSNR: 26.8708, SSIM: 0.7904
+2026-11-25 14:38:50,536 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 26.8708
+2026-11-25 14:38:57,285 Epoch 6/15, Loss: 15.3172, PSNR: 27.2678, SSIM: 0.8082
+2026-11-25 14:38:57,309 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 27.2678
+2026-11-25 14:39:04,258 Epoch 7/15, Loss: 14.5123, PSNR: 27.7360, SSIM: 0.8225
+2026-11-25 14:39:04,282 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 27.7360
+2026-11-25 14:39:11,071 Epoch 8/15, Loss: 13.6765, PSNR: 28.0230, SSIM: 0.8321
+2026-11-25 14:39:11,095 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 28.0230
+2026-11-25 14:39:17,880 Epoch 9/15, Loss: 13.2556, PSNR: 28.2606, SSIM: 0.8395
+2026-11-25 14:39:17,903 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 28.2606
+2026-11-25 14:39:24,700 Epoch 10/15, Loss: 13.0082, PSNR: 28.4608, SSIM: 0.8454
+2026-11-25 14:39:24,723 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 28.4608
+2026-11-25 14:39:31,604 Epoch 11/15, Loss: 12.5966, PSNR: 28.5996, SSIM: 0.8492
+2026-11-25 14:39:31,627 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 28.5996
+2026-11-25 14:39:38,446 Epoch 12/15, Loss: 12.4523, PSNR: 28.6853, SSIM: 0.8519
+2026-11-25 14:39:38,474 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 28.6853
+2026-11-25 14:39:45,380 Epoch 13/15, Loss: 12.2871, PSNR: 28.7208, SSIM: 0.8532
+2026-11-25 14:39:45,404 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 28.7208
+2026-11-25 14:39:52,171 Epoch 14/15, Loss: 12.2081, PSNR: 28.7600, SSIM: 0.8537
+2026-11-25 14:39:52,195 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 28.7600
+2026-11-25 14:39:58,988 Epoch 15/15, Loss: 12.2296, PSNR: 28.7671, SSIM: 0.8539
+2026-11-25 14:39:59,011 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_4x.pth with PSNR: 28.7671

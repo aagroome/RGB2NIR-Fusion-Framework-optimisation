@@ -1,0 +1,27 @@
+2026-11-25 14:36:13,322 Dataset: Drybean; NIR scale: 8x; LR: 0.0002; Epochs: 15; Device: cuda
+2026-11-25 14:36:13,514 Train loader: 75; Test loader: 60
+2026-11-25 14:36:14,708 Training started.
+2026-11-25 14:36:22,513 Epoch 1/15, Loss: 41.5559, PSNR: 16.6752, SSIM: 0.5398
+2026-11-25 14:36:22,536 [SAVED] Model saved to trained_weights/smoke_spectral_fused_drybean_8x.pth with PSNR: 16.6752
+2026-11-25 14:36:29,332 Epoch 2/15, Loss: 31.4370, PSNR: 17.8068, SSIM: 0.6389
+2026-11-25 14:36:29,356 [SAVED] Model saved to trained_weights/smoke_spectral_fused_drybean_8x.pth with PSNR: 17.8068
+2026-11-25 14:36:36,126 Epoch 3/15, Loss: 27.4875, PSNR: 18.0417, SSIM: 0.6955
+2026-11-25 14:36:36,150 [SAVED] Model saved to trained_weights/smoke_spectral_fused_drybean_8x.pth with PSNR: 18.0417
+2026-11-25 14:36:42,898 Epoch 4/15, Loss: 25.4760, PSNR: 18.6516, SSIM: 0.7222
+2026-11-25 14:36:42,923 [SAVED] Model saved to trained_weights/smoke_spectral_fused_drybean_8x.pth with PSNR: 18.6516
+2026-11-25 14:36:49,694 Epoch 5/15, Loss: 24.6079, PSNR: 18.7814, SSIM: 0.7385
+2026-11-25 14:36:49,717 [SAVED] Model saved to trained_weights/smoke_spectral_fused_drybean_8x.pth with PSNR: 18.7814
+2026-11-25 14:36:56,456 Epoch 6/15, Loss: 23.7847, PSNR: 19.8501, SSIM: 0.7402
+2026-11-25 14:36:56,479 [SAVED] Model saved to trained_weights/smoke_spectral_fused_drybean_8x.pth with PSNR: 19.8501
+2026-11-25 14:37:03,286 Epoch 7/15, Loss: 23.2507, PSNR: 19.4403, SSIM: 0.7585
+2026-11-25 14:37:10,077 Epoch 8/15, Loss: 22.7428, PSNR: 19.7651, SSIM: 0.7637
+2026-11-25 14:37:16,840 Epoch 9/15, Loss: 22.4266, PSNR: 20.2241, SSIM: 0.7663
+2026-11-25 14:37:16,864 [SAVED] Model saved to trained_weights/smoke_spectral_fused_drybean_8x.pth with PSNR: 20.2241
+2026-11-25 14:37:23,660 Epoch 10/15, Loss: 22.1953, PSNR: 20.0586, SSIM: 0.7741
+2026-11-25 14:37:30,448 Epoch 11/15, Loss: 22.0422, PSNR: 20.1004, SSIM: 0.7767
+2026-11-25 14:37:37,250 Epoch 12/15, Loss: 21.7571, PSNR: 20.2207, SSIM: 0.7784
+2026-11-25 14:37:44,015 Epoch 13/15, Loss: 21.7207, PSNR: 20.2865, SSIM: 0.7786
+2026-11-25 14:37:44,039 [SAVED] Model saved to trained_weights/smoke_spectral_fused_drybean_8x.pth with PSNR: 20.2865
+2026-11-25 14:37:50,818 Epoch 14/15, Loss: 21.6039, PSNR: 20.3030, SSIM: 0.7796
+2026-11-25 14:37:50,842 [SAVED] Model saved to trained_weights/smoke_spectral_fused_drybean_8x.pth with PSNR: 20.3030
+2026-11-25 14:37:57,509 Epoch 15/15, Loss: 21.7045, PSNR: 20.2563, SSIM: 0.7800

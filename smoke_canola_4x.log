@@ -1,0 +1,28 @@
+2026-11-25 14:32:14,519 Dataset: Canola; NIR scale: 4x; LR: 0.0002; Epochs: 15; Device: cuda
+2026-11-25 14:32:14,750 Train loader: 75; Test loader: 60
+2026-11-25 14:32:15,980 Training started.
+2026-11-25 14:32:24,080 Epoch 1/15, Loss: 48.1761, PSNR: 16.8487, SSIM: 0.4236
+2026-11-25 14:32:24,104 [SAVED] Model saved to trained_weights/smoke_spectral_fused_canola_4x.pth with PSNR: 16.8487
+2026-11-25 14:32:30,906 Epoch 2/15, Loss: 34.5700, PSNR: 16.9393, SSIM: 0.5371
+2026-11-25 14:32:30,930 [SAVED] Model saved to trained_weights/smoke_spectral_fused_canola_4x.pth with PSNR: 16.9393
+2026-11-25 14:32:37,744 Epoch 3/15, Loss: 30.7762, PSNR: 17.4441, SSIM: 0.5653
+2026-11-25 14:32:37,767 [SAVED] Model saved to trained_weights/smoke_spectral_fused_canola_4x.pth with PSNR: 17.4441
+2026-11-25 14:32:44,611 Epoch 4/15, Loss: 29.2358, PSNR: 17.3931, SSIM: 0.5892
+2026-11-25 14:32:51,634 Epoch 5/15, Loss: 28.2365, PSNR: 17.7735, SSIM: 0.6139
+2026-11-25 14:32:51,657 [SAVED] Model saved to trained_weights/smoke_spectral_fused_canola_4x.pth with PSNR: 17.7735
+2026-11-25 14:32:58,686 Epoch 6/15, Loss: 27.2339, PSNR: 17.9847, SSIM: 0.6379
+2026-11-25 14:32:58,710 [SAVED] Model saved to trained_weights/smoke_spectral_fused_canola_4x.pth with PSNR: 17.9847
+2026-11-25 14:33:05,674 Epoch 7/15, Loss: 26.3515, PSNR: 18.3361, SSIM: 0.6535
+2026-11-25 14:33:05,698 [SAVED] Model saved to trained_weights/smoke_spectral_fused_canola_4x.pth with PSNR: 18.3361
+2026-11-25 14:33:12,519 Epoch 8/15, Loss: 25.4402, PSNR: 18.0056, SSIM: 0.6759
+2026-11-25 14:33:19,279 Epoch 9/15, Loss: 24.8939, PSNR: 18.2054, SSIM: 0.6873
+2026-11-25 14:33:26,007 Epoch 10/15, Loss: 24.4402, PSNR: 18.1323, SSIM: 0.6951
+2026-11-25 14:33:33,127 Epoch 11/15, Loss: 24.3128, PSNR: 18.4170, SSIM: 0.6968
+2026-11-25 14:33:33,151 [SAVED] Model saved to trained_weights/smoke_spectral_fused_canola_4x.pth with PSNR: 18.4170
+2026-11-25 14:33:39,973 Epoch 12/15, Loss: 24.1202, PSNR: 18.4289, SSIM: 0.7017
+2026-11-25 14:33:39,997 [SAVED] Model saved to trained_weights/smoke_spectral_fused_canola_4x.pth with PSNR: 18.4289
+2026-11-25 14:33:46,794 Epoch 13/15, Loss: 23.9699, PSNR: 18.4447, SSIM: 0.7029
+2026-11-25 14:33:46,818 [SAVED] Model saved to trained_weights/smoke_spectral_fused_canola_4x.pth with PSNR: 18.4447
+2026-11-25 14:33:54,148 Epoch 14/15, Loss: 23.8856, PSNR: 18.4218, SSIM: 0.7046
+2026-11-25 14:34:00,969 Epoch 15/15, Loss: 23.8540, PSNR: 18.4820, SSIM: 0.7041
+2026-11-25 14:34:00,993 [SAVED] Model saved to trained_weights/smoke_spectral_fused_canola_4x.pth with PSNR: 18.4820

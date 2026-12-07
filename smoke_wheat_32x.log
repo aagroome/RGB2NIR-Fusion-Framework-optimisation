@@ -1,0 +1,24 @@
+2026-11-25 14:40:13,855 Dataset: Wheat; NIR scale: 32x; LR: 0.0002; Epochs: 15; Device: cuda
+2026-11-25 14:40:13,936 Train loader: 75; Test loader: 60
+2026-11-25 14:40:15,135 Training started.
+2026-11-25 14:40:22,728 Epoch 1/15, Loss: 55.1045, PSNR: 13.1664, SSIM: 0.4469
+2026-11-25 14:40:22,752 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_32x.pth with PSNR: 13.1664
+2026-11-25 14:40:29,495 Epoch 2/15, Loss: 41.5615, PSNR: 13.1291, SSIM: 0.5424
+2026-11-25 14:40:36,244 Epoch 3/15, Loss: 38.6157, PSNR: 13.2198, SSIM: 0.5816
+2026-11-25 14:40:36,268 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_32x.pth with PSNR: 13.2198
+2026-11-25 14:40:43,058 Epoch 4/15, Loss: 36.4486, PSNR: 13.5533, SSIM: 0.6009
+2026-11-25 14:40:43,082 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_32x.pth with PSNR: 13.5533
+2026-11-25 14:40:49,816 Epoch 5/15, Loss: 35.1096, PSNR: 13.6991, SSIM: 0.6211
+2026-11-25 14:40:49,839 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_32x.pth with PSNR: 13.6991
+2026-11-25 14:40:56,676 Epoch 6/15, Loss: 34.0882, PSNR: 13.7159, SSIM: 0.6382
+2026-11-25 14:40:56,700 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_32x.pth with PSNR: 13.7159
+2026-11-25 14:41:03,500 Epoch 7/15, Loss: 33.4239, PSNR: 13.3045, SSIM: 0.6522
+2026-11-25 14:41:10,313 Epoch 8/15, Loss: 32.8798, PSNR: 13.1907, SSIM: 0.6607
+2026-11-25 14:41:17,111 Epoch 9/15, Loss: 32.2839, PSNR: 13.5233, SSIM: 0.6646
+2026-11-25 14:41:23,899 Epoch 10/15, Loss: 32.2545, PSNR: 13.9843, SSIM: 0.6679
+2026-11-25 14:41:23,923 [SAVED] Model saved to trained_weights/smoke_spectral_fused_wheat_32x.pth with PSNR: 13.9843
+2026-11-25 14:41:30,795 Epoch 11/15, Loss: 31.9021, PSNR: 13.8141, SSIM: 0.6719
+2026-11-25 14:41:37,828 Epoch 12/15, Loss: 31.7282, PSNR: 13.7156, SSIM: 0.6748
+2026-11-25 14:41:44,632 Epoch 13/15, Loss: 31.7410, PSNR: 13.8594, SSIM: 0.6745
+2026-11-25 14:41:51,389 Epoch 14/15, Loss: 31.7124, PSNR: 13.8772, SSIM: 0.6752
+2026-11-25 14:41:58,119 Epoch 15/15, Loss: 31.9197, PSNR: 13.8878, SSIM: 0.6753

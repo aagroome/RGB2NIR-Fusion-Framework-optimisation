@@ -12,6 +12,7 @@ from dataloader_fuse import create_dataloaders
 import numpy as np
 import logging
 import sys
+import argparse
 
 
 def calculate_psnr(img1, img2, max_pixel_value=1.0, gt_mean=False):
@@ -64,32 +65,60 @@ def validate(model, dataloader, device):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--dataset', default=os.environ.get('TRAIN_DATASET', 'Drybean'))
+    parser.add_argument('--scale', default=os.environ.get('NIR_SCALE', '8x'))
+    parser.add_argument('--epochs', type=int, default=None)
+    args = parser.parse_args()
+
+    dataset = args.dataset.capitalize()
+    scale = args.scale.lower()
+    if dataset not in ('Canola', 'Drybean', 'Wheat'):
+        raise ValueError(f'Unsupported dataset: {dataset}')
+    if scale not in ('4x', '8x', '32x'):
+        raise ValueError(f'Unsupported NIR scale: {scale}')
+
+    log_path = os.environ.get(
+        'TRAINING_LOG', f'training_{dataset.lower()}_{scale}.log'
+    )
+
     # === Logging setup ===
     logging.basicConfig(
         level=logging.INFO,
         format='%(asctime)s %(message)s',
         handlers=[
-            logging.FileHandler("training_log.txt", mode='w'),
+            logging.FileHandler(log_path, mode='w'),
             logging.StreamHandler(sys.stdout)
         ],
         force=True  # Ensures clean logging setup
     )
 
-    # === Your 3 input paths ===
-    train_rgb = 'RGB-NIR-Fusion-Dataset/Drybean/Train/RGB'
-    train_nir_up = 'RGB-NIR-Fusion-Dataset/Drybean/Train/upscaled_images_8x'
-    train_nir_gt = 'RGB-NIR-Fusion-Dataset/Drybean/Train/NIR'
-    test_rgb = 'RGB-NIR-Fusion-Dataset/Drybean/Test/RGB'
-    test_nir_up = 'RGB-NIR-Fusion-Dataset/Drybean/Test/upscaled_images_8x'
-    test_nir_gt = 'RGB-NIR-Fusion-Dataset/Drybean/Test/NIR'
+    train_root = f'RGB-NIR-Fusion-Dataset/{dataset}/Train'
+    test_root = f'RGB-NIR-Fusion-Dataset/{dataset}/Test'
+    if scale == '4x':
+        train_scale_folder = test_scale_folder = 'upscaled_images'
+    elif scale == '8x' and dataset == 'Wheat':
+        train_scale_folder = 'NIR_upscaled_images_updated_8x'
+        test_scale_folder = 'upscaled_images_8x'
+    else:
+        train_scale_folder = test_scale_folder = f'upscaled_images_{scale}'
+    train_rgb = f'{train_root}/RGB'
+    train_nir_up = f'{train_root}/{train_scale_folder}'
+    train_nir_gt = f'{train_root}/NIR'
+    test_rgb = f'{test_root}/RGB'
+    test_nir_up = f'{test_root}/{test_scale_folder}'
+    test_nir_gt = f'{test_root}/NIR'
 
     learning_rate = float(os.environ.get('LEARNING_RATE', '2e-4'))
-    num_epochs = int(os.environ.get('NUM_EPOCHS', '500'))
+    num_epochs = args.epochs or int(os.environ.get('NUM_EPOCHS', '500'))
     batch_size = int(os.environ.get('BATCH_SIZE', '4'))
     crop_size = int(os.environ.get('CROP_SIZE', '256'))
 
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-    logging.info(f'LR: {learning_rate}; Epochs: {num_epochs}; Device: {device}')
+    logging.info(
+        f'Dataset: {dataset}; NIR scale: {scale}; '
+        f'LR: {learning_rate}; Epochs: {num_epochs}; Device: {device}'
+    )
 
     train_loader, test_loader = create_dataloaders(
         train_rgb, train_nir_up, train_nir_gt,
@@ -135,7 +164,10 @@ def main():
 
         if avg_psnr > best_psnr:
             best_psnr = avg_psnr
-            model_path = 'trained_weights/spectral_fused_drybean_updated_8x.pth'
+            model_path = os.environ.get(
+                'MODEL_PATH',
+                f'trained_weights/spectral_fused_{dataset.lower()}_{scale}.pth'
+            )
             torch.save(model.state_dict(), model_path)
             logging.info(f'[SAVED] Model saved to {model_path} with PSNR: {best_psnr:.4f}')
 

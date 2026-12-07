@@ -151,8 +151,6 @@ class SpectralLPIENet(nn.Module):
         if len(spec.shape) != 4:
             raise ValueError(f"Expected [B, C, H, W] spectral input, got {spec.shape}.")
 
-        global_residual = rgb.mean(dim=1, keepdim=True)
-
         rgb_encoder_outputs = []
         x = rgb
         for i, encoder in enumerate(self._rgb_encoders):
@@ -186,7 +184,7 @@ class SpectralLPIENet(nn.Module):
 
         x = self._inverse_block(x)
         x = self._attention_tail(x)
-        return x + global_residual
+        return torch.sigmoid(x)
 
 
 class MIRNetFused(nn.Module):
